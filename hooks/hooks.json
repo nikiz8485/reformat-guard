@@ -1,0 +1,17 @@
+{
+  "description": "Warn the agent about layout-only changes in files it just edited",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|MultiEdit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/bin/reformat-guard.js\" hook",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "reformat-guard",
+  "description": "Tells Claude when an edit only changed whitespace or line breaks in lines it did not need to touch.",
+  "owner": {
+    "name": "nikiz8485"
+  },
+  "plugins": [
+    {
+      "name": "reformat-guard",
+      "source": "./",
+      "description": "Tells Claude when an edit only changed whitespace or line breaks in lines it did not need to touch."
+    }
+  ]
+}

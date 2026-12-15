@@ -1,0 +1,13 @@
+{
+  "name": "reformat-guard",
+  "version": "0.1.0",
+  "description": "Tells Claude when an edit only changed whitespace or line breaks in lines it did not need to touch.",
+  "author": {
+    "name": "nikiz8485"
+  },
+  "repository": "https://github.com/nikiz8485/reformat-guard",
+  "license": "MIT",
+  "network": {
+    "hosts": []
+  }
+}

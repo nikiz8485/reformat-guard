@@ -1,0 +1,15 @@
+{
+  "name": "reformat-guard",
+  "version": "0.1.0",
+  "description": "Reports diff hunks that only change whitespace or line breaks, as a CI check and a Claude Code hook.",
+  "type": "module",
+  "bin": { "reformat-guard": "bin/reformat-guard.js" },
+  "engines": { "node": ">=20" },
+  "files": ["bin", "src", "hooks", ".claude-plugin", "examples", "README.md", "LICENSE", "CHANGELOG.md"],
+  "scripts": { "test": "node --test test/*.test.js" },
+  "keywords": ["diff", "whitespace", "formatting", "ci", "claude-code", "claude-code-plugin", "git"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/nikiz8485/reformat-guard.git" },
+  "bugs": { "url": "https://github.com/nikiz8485/reformat-guard/issues" },
+  "homepage": "https://github.com/nikiz8485/reformat-guard#readme"
+}
