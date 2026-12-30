@@ -10,4 +10,4 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: npx reformat-guard check origin/${{ github.base_ref }}
+      - run: npx -y github:nikiz8485/reformat-guard#v0.1.1 check origin/${{ github.base_ref }}

@@ -9,7 +9,7 @@ Coding agents (and humans) often reformat lines they did not need to touch: re-i
 ## Install
 
 ```sh
-npx reformat-guard --help          # CLI, no install
+npx -y github:nikiz8485/reformat-guard#v0.1.1 --help          # CLI, no install
 ```
 
 As a Claude Code plugin (adds a PostToolUse hook for Edit, MultiEdit and Write):
@@ -94,7 +94,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: npx reformat-guard check origin/${{ github.base_ref }}
+      - run: npx -y github:nikiz8485/reformat-guard#v0.1.1 check origin/${{ github.base_ref }}
 ```
 
 `fetch-depth: 0` is needed so the merge base exists.

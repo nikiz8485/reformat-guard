@@ -1,6 +1,6 @@
 {
   "name": "reformat-guard",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Reports diff hunks that only change whitespace or line breaks, as a CI check and a Claude Code hook.",
   "type": "module",
   "bin": { "reformat-guard": "bin/reformat-guard.js" },
